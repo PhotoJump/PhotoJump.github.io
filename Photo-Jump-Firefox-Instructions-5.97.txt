@@ -2,13 +2,13 @@ PHOTO JUMP FOR FIREFOX
 Installation and activation guide | Monthly subscription
 
 1. Open Firefox and visit:
-   https://photojump.github.io/Photo%20Jump%205.97%20Firefox-Locked-S.xpi
-2. Approve the Firefox installation prompt. If the file downloads instead,
-   open about:addons, select the gear menu, choose Install Add-on From File,
-   and select the downloaded XPI. Confirm the installation.
+   https://photojump.pages.dev/install-firefox.html
+2. Click Install for Firefox and approve the installation prompt.
+   If the file downloads instead, open about:addons, select the gear
+   menu, choose Install Add-on From File, and select the downloaded XPI.
 3. Open the Firefox extensions (puzzle-piece) menu, select Photo Jump,
-   then click Activate license, or start a photo search to open activation. Enter the key from your Freemius email
-   and click Activate license.
+   then click Activate license, or start a photo search to open activation.
+   Enter the key from your Freemius email and click Activate license.
 4. Sign into Facebook and open a Photos page, album or group Media section.
    Allow Facebook site access if Firefox requests it. If the tab was
    already open before installation, reload it once if necessary.
@@ -22,4 +22,4 @@ Make sure Photo Jump is enabled in about:addons and has Facebook access.
 If activation fails, check that you entered the Firefox license key exactly.
 Keep your license key private. Your monthly plan covers Firefox only.
 Manage or cancel your subscription through the Freemius Customer Portal.
-Support: https://photojump.github.io/support.html
+Support: https://photojump.pages.dev/support.html
