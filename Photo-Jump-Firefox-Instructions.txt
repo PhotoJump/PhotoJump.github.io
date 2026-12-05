@@ -1,0 +1,28 @@
+PHOTO JUMP FOR FIREFOX
+Installation and activation guide | Monthly subscription
+
+1. Open Firefox and visit:
+   https://photojump.pages.dev/install-firefox.html
+2. Click Install for Firefox and approve the normal installation prompt.
+   If the file downloads instead, open about:addons, select the gear menu,
+   choose Install Add-on From File, select the downloaded XPI and confirm.
+3. Click the Photo Jump icon in Firefox's extensions (puzzle-piece) menu.
+   Paste the license key from your Freemius email into the small popup
+   and click Activate. You can do this from any tab.
+4. Sign into Facebook and open a supported photo album, Photos page or
+   group Media section. Allow Facebook site access if Firefox requests it.
+   If the page was open before installation, reload it once if necessary.
+5. Choose Yes to allow the floating calendar. Read the user agreement
+   and choose Accept. Both choices are saved for this Firefox installation.
+6. Select a month and year to search. On later supported photo pages,
+   the calendar should open automatically. There is no need to enter your
+   license key or accept the agreement again during normal use.
+
+HELP
+Keep your subscription active and allow Firefox to retain extension data.
+If a connection error occurs, reopen the Photo Jump popup and Recheck.
+Do not uninstall when updating. To switch keys or move to another browser
+installation, open Manage license and deactivate the old installation first.
+If an old installation is no longer accessible, manage its activation in
+the Freemius Customer Portal. Keep your license key private.
+Support: https://photojump.pages.dev/support.html
