@@ -1,5 +1,5 @@
 // Public links only. Never add credentials here.
-const LAUNCH_ENABLED = true;
+const LAUNCH_ENABLED = false;
 
 const LINKS = {
   monthly_firefox: "https://checkout.freemius.com/app/46848/plan/82525/licenses/1/?trial=true&billing_cycle=monthly",
